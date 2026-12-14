@@ -122,7 +122,7 @@ dialog{width:100%;max-width:100%;margin:auto 0 0;border-radius:24px 24px 0 0;max
   <p><b>Mode edit.</b> Setelah selesai, tekan “Unduh index.html”, lalu upload file itu ke GitHub atau Netlify.</p>
   <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px">
     <button id="add">Tambah link</button><button id="info" class="soft">Ubah judul & pengumuman</button>
-    <button id="save">Unduh index.html</button><button id="reset" class="soft">Batalkan perubahan</button>
+    <button id="pw" class="soft">Ganti kata sandi</button><button id="imp" class="soft">Impor link dari file lama</button><button id="save">Unduh index.html</button><button id="reset" class="soft">Batalkan perubahan</button>
   </div>
 </div>
 <input id="q" type="search" placeholder="Cari link…" aria-label="Cari link">
@@ -149,7 +149,8 @@ dialog{width:100%;max-width:100%;margin:auto 0 0;border-radius:24px 24px 0 0;max
    "hot": true,
    "title_ar": "الموقع الإلكتروني للمؤسسة",
    "desc_ar": "الموقع الرسمي لمؤسسة الرسالة",
-   "cat_ar": "الموقع الإلكتروني"
+   "cat_ar": "الموقع الإلكتروني",
+   "locked": false
   },
   {
    "icon": "🗂️",
@@ -186,7 +187,8 @@ dialog{width:100%;max-width:100%;margin:auto 0 0;border-radius:24px 24px 0 0;max
    ],
    "title_ar": "خطة العمل",
    "desc_ar": "خطط البرامج السنوية",
-   "cat_ar": "العمل والتقارير"
+   "cat_ar": "العمل والتقارير",
+   "locked": true
   },
   {
    "icon": "📊",
@@ -223,7 +225,8 @@ dialog{width:100%;max-width:100%;margin:auto 0 0;border-radius:24px 24px 0 0;max
    ],
    "title_ar": "تقييم العمل",
    "desc_ar": "نتائج تقييم البرامج",
-   "cat_ar": "العمل والتقارير"
+   "cat_ar": "العمل والتقارير",
+   "locked": true
   },
   {
    "icon": "💡",
@@ -260,7 +263,8 @@ dialog{width:100%;max-width:100%;margin:auto 0 0;border-radius:24px 24px 0 0;max
    ],
    "title_ar": "العصف الذهني",
    "desc_ar": "الأفكار المقترحة ومخرجات النقاش",
-   "cat_ar": "العمل والتقارير"
+   "cat_ar": "العمل والتقارير",
+   "locked": true
   },
   {
    "icon": "🎬",
@@ -297,7 +301,8 @@ dialog{width:100%;max-width:100%;margin:auto 0 0;border-radius:24px 24px 0 0;max
    ],
    "title_ar": "التقارير المرئية",
    "desc_ar": "تقارير الأنشطة المصوَّرة",
-   "cat_ar": "العمل والتقارير"
+   "cat_ar": "العمل والتقارير",
+   "locked": true
   },
   {
    "icon": "🗄️",
@@ -334,7 +339,8 @@ dialog{width:100%;max-width:100%;margin:auto 0 0;border-radius:24px 24px 0 0;max
    ],
    "title_ar": "بيانات الأقسام",
    "desc_ar": "بيانات الأقسام الخمسة",
-   "cat_ar": "البيانات"
+   "cat_ar": "البيانات",
+   "locked": true
   },
   {
    "icon": "fa:whatsapp",
@@ -344,7 +350,8 @@ dialog{width:100%;max-width:100%;margin:auto 0 0;border-radius:24px 24px 0 0;max
    "cat": "Kontak",
    "title_ar": "الواتساب",
    "desc_ar": "للاستفسارات والمعلومات",
-   "cat_ar": "التواصل"
+   "cat_ar": "التواصل",
+   "locked": false
   },
   {
    "icon": "📸",
@@ -354,7 +361,8 @@ dialog{width:100%;max-width:100%;margin:auto 0 0;border-radius:24px 24px 0 0;max
    "cat": "Media Sosial",
    "title_ar": "إنستغرام",
    "desc_ar": "آخر أخبار الأنشطة",
-   "cat_ar": "وسائل التواصل الاجتماعي"
+   "cat_ar": "وسائل التواصل الاجتماعي",
+   "locked": false
   },
   {
    "icon": "▶️",
@@ -364,7 +372,8 @@ dialog{width:100%;max-width:100%;margin:auto 0 0;border-radius:24px 24px 0 0;max
    "cat": "Media Sosial",
    "title_ar": "يوتيوب",
    "desc_ar": "التوثيق المرئي",
-   "cat_ar": "وسائل التواصل الاجتماعي"
+   "cat_ar": "وسائل التواصل الاجتماعي",
+   "locked": false
   },
   {
    "icon": "♪",
@@ -374,7 +383,8 @@ dialog{width:100%;max-width:100%;margin:auto 0 0;border-radius:24px 24px 0 0;max
    "cat": "Media Sosial",
    "title_ar": "تيك توك",
    "desc_ar": "مقاطع قصيرة من الأنشطة",
-   "cat_ar": "وسائل التواصل الاجتماعي"
+   "cat_ar": "وسائل التواصل الاجتماعي",
+   "locked": false
   },
   {
    "icon": "f",
@@ -384,7 +394,8 @@ dialog{width:100%;max-width:100%;margin:auto 0 0;border-radius:24px 24px 0 0;max
    "cat": "Media Sosial",
    "title_ar": "فيسبوك",
    "desc_ar": "الأخبار والتوثيق",
-   "cat_ar": "وسائل التواصل الاجتماعي"
+   "cat_ar": "وسائل التواصل الاجتماعي",
+   "locked": false
   },
   {
    "icon": "@",
@@ -394,7 +405,8 @@ dialog{width:100%;max-width:100%;margin:auto 0 0;border-radius:24px 24px 0 0;max
    "cat": "Media Sosial",
    "title_ar": "ثريدز",
    "desc_ar": "أحاديث وأخبار موجزة",
-   "cat_ar": "وسائل التواصل الاجتماعي"
+   "cat_ar": "وسائل التواصل الاجتماعي",
+   "locked": false
   },
   {
    "icon": "𝕏",
@@ -404,7 +416,8 @@ dialog{width:100%;max-width:100%;margin:auto 0 0;border-radius:24px 24px 0 0;max
    "cat": "Media Sosial",
    "title_ar": "إكس (تويتر)",
    "desc_ar": "آخر المستجدات",
-   "cat_ar": "وسائل التواصل الاجتماعي"
+   "cat_ar": "وسائل التواصل الاجتماعي",
+   "locked": false
   },
   {
    "icon": "📍",
@@ -414,7 +427,8 @@ dialog{width:100%;max-width:100%;margin:auto 0 0;border-radius:24px 24px 0 0;max
    "cat": "Kontak",
    "title_ar": "موقع المؤسسة",
    "desc_ar": "عرض الموقع على خرائط جوجل",
-   "cat_ar": "التواصل"
+   "cat_ar": "التواصل",
+   "locked": false
   },
   {
    "icon": "📊",
@@ -451,7 +465,8 @@ dialog{width:100%;max-width:100%;margin:auto 0 0;border-radius:24px 24px 0 0;max
    ],
    "title_ar": "لوحة البيانات",
    "desc_ar": "مؤشرات أداء الأقسام الخمسة",
-   "cat_ar": "البيانات"
+   "cat_ar": "البيانات",
+   "locked": true
   },
   {
    "icon": "📁",
@@ -493,7 +508,8 @@ dialog{width:100%;max-width:100%;margin:auto 0 0;border-radius:24px 24px 0 0;max
    ],
    "title_ar": "وثائق المؤسسة",
    "desc_ar": "الوثائق النظامية والرسمية",
-   "cat_ar": "الوثائق والأرشيف"
+   "cat_ar": "الوثائق والأرشيف",
+   "locked": true
   },
   {
    "icon": "📝",
@@ -503,7 +519,8 @@ dialog{width:100%;max-width:100%;margin:auto 0 0;border-radius:24px 24px 0 0;max
    "cat": "Dokumen & Arsip",
    "title_ar": "محاضر اجتماعات المؤسسة",
    "desc_ar": "وقائع الاجتماعات وقراراتها",
-   "cat_ar": "الوثائق والأرشيف"
+   "cat_ar": "الوثائق والأرشيف",
+   "locked": true
   },
   {
    "icon": "🗃️",
@@ -520,7 +537,8 @@ dialog{width:100%;max-width:100%;margin:auto 0 0;border-radius:24px 24px 0 0;max
    ],
    "title_ar": "أرشيف المؤسسة",
    "desc_ar": "الملفات المحفوظة",
-   "cat_ar": "الوثائق والأرشيف"
+   "cat_ar": "الوثائق والأرشيف",
+   "locked": true
   },
   {
    "icon": "📰",
@@ -607,7 +625,8 @@ dialog{width:100%;max-width:100%;margin:auto 0 0;border-radius:24px 24px 0 0;max
    ],
    "title_ar": "بروشورات المشاريع",
    "desc_ar": "خمسة عشر بروشورًا تعريفيًا",
-   "cat_ar": "المشاريع"
+   "cat_ar": "المشاريع",
+   "locked": false
   }
  ],
  "title_ar": "الروابط الرسمية لمؤسسة الرسالة",
@@ -625,7 +644,7 @@ let data=structuredClone(original), cat='Semua';
 if(admin){try{data=JSON.parse(localStorage.getItem(KEY))||data}catch(e){}}
 const el=(tag,props={},...kids)=>{const n=Object.assign(document.createElement(tag),props);n.append(...kids);return n};
 const ic=v=>v&&v.startsWith('fa:')?el('i',{className:'fa-brands fa-'+v.slice(3),ariaHidden:'true'}):v||'🔗';
-const AR={'Semua':'الكل','Tutup':'إغلاق','Kembali':'رجوع','Salin link':'نسخ الرابط','Link tersalin ✓':'تم نسخ الرابط ✓','Gagal, salin dari teks di atas':'تعذّر النسخ، انسخ الرابط أعلاه','Buka link':'فتح الرابط','Bagikan':'مشاركة','Lihat link':'فتح الرابط','Link ini belum diisi oleh admin.':'لم يُضَف هذا الرابط بعد.','Pilih salah satu.':'اختر أحد الخيارات.','Tersedia':'متاح','tersedia':'متاح','belum diisi':'غير متاح بعد','Belum diisi':'غير متاح بعد','Tahun Hijriah':'السنة الهجرية','Cari link…':'ابحث عن رابط…','Link tidak ditemukan. Coba kata lain.':'لا توجد نتائج. جرّب كلمة أخرى.'};
+const AR={'Menu ini dikunci':'هذا القسم محمي','Masukkan kata sandi pengurus.':'أدخل كلمة مرور الإدارة.','Kata sandi':'كلمة المرور','Buka kunci':'فتح القفل','Kata sandi salah.':'كلمة المرور غير صحيحة.','Memeriksa…':'جارٍ التحقق…','Semua':'الكل','Tutup':'إغلاق','Kembali':'رجوع','Salin link':'نسخ الرابط','Link tersalin ✓':'تم نسخ الرابط ✓','Gagal, salin dari teks di atas':'تعذّر النسخ، انسخ الرابط أعلاه','Buka link':'فتح الرابط','Bagikan':'مشاركة','Lihat link':'فتح الرابط','Link ini belum diisi oleh admin.':'لم يُضَف هذا الرابط بعد.','Pilih salah satu.':'اختر أحد الخيارات.','Tersedia':'متاح','tersedia':'متاح','belum diisi':'غير متاح بعد','Belum diisi':'غير متاح بعد','Tahun Hijriah':'السنة الهجرية','Cari link…':'ابحث عن رابط…','Link tidak ditemukan. Coba kata lain.':'لا توجد نتائج. جرّب كلمة أخرى.'};
 const params=new URLSearchParams(location.search);
 let lang=params.get('lang');
 if(!lang){try{lang=localStorage.getItem('arrisalah-lang')}catch(e){}}
@@ -659,7 +678,10 @@ function openLink(l,back){
   box.append(close());
   modal(el('h3',{},ic(l.icon),' '+tr(l,'title')),el('p',{textContent:l.url}),box);
 }
-function persist(){try{localStorage.setItem(KEY,JSON.stringify(data))}catch(e){}render()}
+function persist(){
+  render();
+  queue=queue.then(async()=>{const s=await seal(data,keys);try{localStorage.setItem(KEY,JSON.stringify(s))}catch(e){}});
+}
 function form(title,fields,obj,done){
   const f=el('form',{className:'stack'},el('h3',{textContent:title}));
   const inputs={};
@@ -687,7 +709,7 @@ function form(title,fields,obj,done){
     done();dlg.close();persist()};
   modal(f);
 }
-const FIELDS=[['icon','Ikon (emoji)'],['title','Nama link'],['title_ar','Nama link (Arab)'],['desc_ar','Keterangan (Arab)'],['cat_ar','Kategori (Arab)'],['desc','Keterangan'],['url','Alamat link (URL)'],['cat','Kategori'],['items','Pilihan di dalam menu (jika ada, menggantikan alamat di atas)','items'],['hot','Sorot dengan warna terang','check']];
+const FIELDS=[['icon','Ikon (emoji)'],['title','Nama link'],['title_ar','Nama link (Arab)'],['desc_ar','Keterangan (Arab)'],['cat_ar','Kategori (Arab)'],['desc','Keterangan'],['url','Alamat link (URL)'],['cat','Kategori'],['items','Pilihan di dalam menu (jika ada, menggantikan alamat di atas)','items'],['hot','Sorot dengan warna terang','check'],['locked','Kunci dengan kata sandi','check']];
 
 function render(){
   document.documentElement.lang=lang==='ar'?'ar':'id';document.documentElement.dir=lang==='ar'?'rtl':'ltr';
@@ -705,9 +727,9 @@ function render(){
     list.append(el('h2',{textContent:tr(items[0],'cat')||c}));
     for(const l of items){
       shown++;
-      const row=el('div',{className:'row'},el('button',{type:'button',className:'link'+(l.hot?' hot':''),onclick:()=>l.items&&l.items.length?openMenu(l):l.url?openLink(l):modal(el('h3',{textContent:tr(l,'title')}),el('p',{textContent:T('Link ini belum diisi oleh admin.')}),el('div',{className:'stack'},close()))},
-        el('span',{className:'ico'},ic(l.icon)),el('span',{},el('b',{textContent:tr(l,'title')}),el('small',{textContent:tr(l,'desc')}))));
-      if(admin){
+      const row=el('div',{className:'row'},el('button',{type:'button',className:'link'+(l.hot?' hot':''),onclick:()=>act(l)},
+        el('span',{className:'ico'},ic(l.icon)),el('span',{},el('b',{textContent:tr(l,'title')}),el('small',{textContent:(l.locked?'🔒 ':'')+tr(l,'desc')}))));
+      if(admin&&keys){
         const move=btn('↑',()=>{const i=data.links.indexOf(l);if(i>0){[data.links[i-1],data.links[i]]=[l,data.links[i-1]];persist()}},'mini');
         move.title='Naikkan';
         const edit=btn('✏️',()=>form('Ubah link',FIELDS,l,()=>{}),'mini');edit.title='Ubah';
@@ -720,22 +742,141 @@ function render(){
   }
   if(!shown)list.append(el('p',{className:'sub',textContent:T('Link tidak ditemukan. Coba kata lain.')}));
 }
+/* ===== kunci kata sandi (AES-GCM) + kode pemulihan ===== */
+let keys=null, queue=Promise.resolve();
+const b64=u=>btoa(String.fromCharCode(...new Uint8Array(u))), unb=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+const rand=n=>crypto.getRandomValues(new Uint8Array(n));
+const clean=c=>c.toUpperCase().replace(/[^A-Z0-9]/g,'');
+async function keyOf(p,salt){
+  const base=await crypto.subtle.importKey('raw',new TextEncoder().encode(p),'PBKDF2',false,['deriveKey']);
+  return crypto.subtle.deriveKey({name:'PBKDF2',salt,iterations:600000,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['encrypt','decrypt']);
+}
+const master=mk=>crypto.subtle.importKey('raw',mk,'AES-GCM',false,['encrypt','decrypt']);
+const gcm=async(op,key,iv,buf)=>new Uint8Array(await crypto.subtle[op]({name:'AES-GCM',iv},key,buf));
+async function wrap(secret,mk){
+  const salt=rand(16), iv=rand(12);
+  return{salt:b64(salt),iv:b64(iv),ct:b64(await gcm('encrypt',await keyOf(secret,salt),iv,mk))};
+}
+async function seal(d,k){
+  const out=structuredClone(d), secrets=[];
+  for(const l of out.links){
+    delete l.s;if(!l.locked)continue;
+    l.s=secrets.length;secrets.push({url:l.url||'',items:(l.items||[]).map(i=>i.url||'')});
+    l.url='';(l.items||[]).forEach(i=>i.url='');
+  }
+  const iv=rand(12), ct=await gcm('encrypt',await master(k.mk),iv,new TextEncoder().encode(JSON.stringify(secrets)));
+  out.vault={v:2,pw:k.pw,rc:k.rc,iv:b64(iv),ct:b64(ct)};return out;
+}
+/* slot: 'pw' = kata sandi, 'rc' = kode pemulihan */
+async function openVault(d,secret,slot){
+  const out=structuredClone(d), v=out.vault;
+  let key, k=null;
+  if(v.v){
+    const w=v[slot], mk=await gcm('decrypt',await keyOf(secret,unb(w.salt)),unb(w.iv),unb(w.ct));
+    key=await master(mk);k={mk,pw:v.pw,rc:v.rc};
+  }else key=await keyOf(secret,unb(v.salt));
+  const secrets=JSON.parse(new TextDecoder().decode(await gcm('decrypt',key,unb(v.iv),unb(v.ct))));
+  for(const l of out.links){
+    if(l.s===undefined)continue;
+    l.url=secrets[l.s].url;(l.items||[]).forEach((i,n)=>i.url=secrets[l.s].items[n]||'');delete l.s;
+  }
+  delete out.vault;return{data:out,keys:k};
+}
+async function createKeys(p){
+  const mk=rand(32), abc='ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+  const code=[...rand(20)].map(x=>abc[x%32]).join('').match(/.{4}/g).join('-');
+  return{code,keys:{mk,pw:await wrap(p,mk),rc:await wrap(clean(code),mk)}};
+}
+function showCode(made,done){
+  const copy=btn('Salin kode',async()=>{try{await navigator.clipboard.writeText(made.code);copy.textContent='Kode tersalin ✓'}catch(e){copy.textContent='Salin manual dari teks di atas'}},'soft');
+  const mail=el('a',{className:'btn soft',textContent:'Kirim ke email',href:'mailto:?subject='+encodeURIComponent('Kode pemulihan link Arrisalah')+'&body='+encodeURIComponent('Kode pemulihan: '+made.code)});
+  const ok=el('input',{type:'checkbox'}), next=btn('Lanjutkan',()=>{keys=made.keys;done()});
+  next.disabled=true;ok.onchange=()=>next.disabled=!ok.checked;
+  modal(el('h3',{textContent:'Kode pemulihan'}),el('p',{textContent:'Hanya ditampilkan sekali. Simpan di email resmi yayasan. Kode ini berlaku setelah index.html diunduh dan di-upload.'}),
+    el('p',{textContent:made.code,style:'font:700 1.15rem monospace;color:#1f4514;user-select:all'}),
+    el('div',{className:'stack'},copy,mail,el('label',{className:'check'},ok,'Kode sudah saya simpan'),next));
+}
+function askPass(title,note,isNew,done,extra){
+  const field=text=>el('input',{type:'password',placeholder:T(text),ariaLabel:T(text),required:true,minLength:isNew?12:1,autocomplete:isNew?'new-password':'current-password'});
+  const a=field('Kata sandi'), b=isNew?field('Ulangi kata sandi'):null, msg=el('p',{role:'alert'});
+  const f=el('form',{className:'stack'},el('h3',{textContent:T(title)}),el('p',{textContent:T(note)}),a);
+  if(b)f.append(b);
+  f.append(msg,el('button',{textContent:T(isNew?'Simpan':'Buka kunci')}));
+  if(extra)f.append(extra);
+  f.append(close());
+  f.onsubmit=async e=>{e.preventDefault();
+    if(b&&a.value!==b.value){msg.textContent='Kedua kata sandi tidak sama.';return}
+    msg.textContent=T('Memeriksa…');
+    try{await done(a.value)}catch(err){msg.textContent=T('Kata sandi salah.')}
+  };
+  modal(f);a.focus();
+}
+function act(l){
+  if(l.locked&&data.vault){
+    const i=data.links.indexOf(l);
+    return askPass('Menu ini dikunci','Masukkan kata sandi pengurus.',false,async p=>{data=(await openVault(data,p,'pw')).data;render();act(data.links[i])});
+  }
+  if(l.items&&l.items.length)return openMenu(l);
+  if(l.url)return openLink(l);
+  modal(el('h3',{textContent:tr(l,'title')}),el('p',{textContent:T('Link ini belum diisi oleh admin.')}),el('div',{className:'stack'},close()));
+}
+/* ambil link dari index.html lama */
+function merge(old){
+  for(const o of old.links){
+    const c=data.links.find(l=>l.title===o.title);
+    if(!c){data.links.push(o);continue}
+    if(o.url)c.url=o.url;
+    (o.items||[]).forEach((x,n)=>{
+      let y=(c.items||=[]).find(i=>i.title===x.title);
+      if(!y&&x.url){y=c.items[n];if(y){y.title=x.title;if(x.title_ar)y.title_ar=x.title_ar}else c.items.push(y={...x})}
+      if(y&&x.url)y.url=x.url;
+    });
+  }
+}
+const ready=()=>{$('#admin').hidden=false;render();dlg.close()};
+function newPassword(title){
+  askPass(title,'Minimal 12 karakter.',true,async p=>showCode(await createKeys(p),()=>{ready();persist()}));
+}
+function forgot(){
+  const c=el('input',{placeholder:'XXXX-XXXX-XXXX-XXXX-XXXX',ariaLabel:'Kode pemulihan',required:true,autocomplete:'off'}), msg=el('p',{role:'alert'});
+  const f=el('form',{className:'stack'},el('h3',{textContent:'Lupa kata sandi'}),el('p',{textContent:'Masukkan kode pemulihan.'}),c,msg,el('button',{textContent:'Lanjutkan'}),close());
+  f.onsubmit=async e=>{e.preventDefault();msg.textContent='Memeriksa…';
+    try{data=(await openVault(data,clean(c.value),'rc')).data;newPassword('Buat kata sandi baru')}catch(err){msg.textContent='Kode pemulihan salah.'}};
+  modal(f);c.focus();
+}
+function unlockAdmin(){
+  if(!data.vault)return newPassword('Buat kata sandi');
+  askPass('Mode admin','Masukkan kata sandi pengurus.',false,async p=>{
+    const r=await openVault(data,p,'pw');data=r.data;
+    if(r.keys){keys=r.keys;ready()}else showCode(await createKeys(p),()=>{ready();persist()});
+  },data.vault.v?btn('Lupa kata sandi?',forgot,'soft'):null);
+}
+
 $('#q').oninput=render;
 $('#add').onclick=()=>{const l={icon:'🔗'};form('Tambah link',FIELDS,l,()=>data.links.push(l))};
 $('#info').onclick=()=>form('Judul & pengumuman',[['title','Judul halaman'],['subtitle','Subjudul'],['popupTitle','Judul popup'],['popupText','Isi popup (kosongkan untuk mematikan)','area'],['title_ar','Judul halaman (Arab)'],['subtitle_ar','Subjudul (Arab)'],['popupTitle_ar','Judul popup (Arab)'],['popupText_ar','Isi popup (Arab)','area']],data,()=>{});
-$('#reset').onclick=()=>{data=structuredClone(original);persist()};
-$('#save').onclick=()=>{
-  const json=JSON.stringify(data,null,1).replace(/</g,'\\u003c');
+$('#reset').onclick=()=>{try{localStorage.removeItem(KEY)}catch(e){}location.reload()};
+$('#save').onclick=async()=>{
+  const json=JSON.stringify(await seal(data,keys),null,1).replace(/</g,'\\u003c');
   const out=SRC.replace(/(<script type="application\/json" id="data">)[\s\S]*?(<\/script>)/,(m,a,b)=>a+'\n'+json+'\n'+b);
   const a=el('a',{href:URL.createObjectURL(new Blob([out],{type:'text/html'})),download:'index.html'});
   document.body.append(a);a.click();a.remove();
 };
+$('#pw').onclick=()=>newPassword('Ganti kata sandi');
+$('#imp').onclick=()=>{const i=el('input',{type:'file',accept:'.html'});i.onchange=async()=>{
+  const m=(await i.files[0].text()).match(/<script type="application\/json" id="data">([\s\S]*?)<\/script>/);
+  const old=m&&JSON.parse(m[1]);
+  if(!old){modal(el('h3',{textContent:'File tidak bisa diimpor'}),el('p',{textContent:'Pilih file index.html dari situs ini.'}),close());return}
+  const take=d=>{merge(d);persist();dlg.close()};
+  if(old.vault)askPass('Kata sandi file lama','Masukkan kata sandi yang dipakai file tersebut.',false,async p=>take((await openVault(old,p,'pw')).data));
+  else take(old)};i.click()};
 onhashchange=()=>location.reload();
-$('#admin').hidden=!admin;
+$('#admin').hidden=true;
 render();
 const welcome=()=>{if(!admin&&data.popupText)modal(el('h3',{textContent:tr(data,'popupTitle')}),el('p',{textContent:tr(data,'popupText')}),el('div',{className:'stack'},btn('Lihat link',()=>dlg.close())))};
 $('#lang').onclick=()=>{lang=lang==='ar'?'id':'ar';try{localStorage.setItem('arrisalah-lang',lang)}catch(e){}render()};
 welcome();
+if(admin)unlockAdmin();
 </script>
 </body>
 </html>
